@@ -1,8 +1,8 @@
 # 🌍 Sismos significativos en el mundo (1965–2016) – Dashboard interactivo
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://URL-DE-TU-APP.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sismos-andres-galvan.streamlit.app)
 
-**Dashboard publicado:** https://URL-DE-TU-APP.streamlit.app
+**Dashboard publicado:** https://sismos-andres-galvan.streamlit.app
 
 ## Descripción del proyecto
 
@@ -39,7 +39,7 @@ El tablero tiene filtros por tipo de evento, profundidad del foco, magnitud y a�
 1. Instale Python 3.10 o superior.
 2. Clone el repositorio:
    ```bash
-   git clone https://github.com/TU_USUARIO/dashboard-sismos.git
+   git clone https://github.com/jagalvanf-cloud/dashboard-sismos.git
    cd dashboard-sismos
    ```
 3. (Opcional) Cree y active un entorno virtual:
